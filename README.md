@@ -649,6 +649,7 @@ Expérimenter et créer des animations CSS
 #### Analyse de texte
 
 - [word-counter](https://freecodetools.org/word-counter), donne des métriques sur un texte (nombre de mots, caractères, paragraphes etc..)
+- [1000 Outils](https://1000-outils.fr/), outils en ligne gratuits sans inscription : compteur de caractères et de mots, formateur JSON, générateur de mot de passe, calculateurs et convertisseurs
 
 #### Contraste
 
